@@ -1,0 +1,13 @@
+﻿import { detectSensitive } from "./src/detector.js";
+const t=(l,x)=>console.log(l.padEnd(24),"->",detectSensitive(x,{minConfidence:0.85,strict:false}).map(f=>f.category+":"+JSON.stringify(f.value)).join(" | ")||"NONE");
+t("btc test m","wallet mgY7dTnKk7Us4iL4W2EXjpguf835ZRf7gX");
+t("btc test 2","wallet 2MtGPKh7p6SsLaZBRagYcxUpn9zwFz5wyVe");
+t("ltc","wallet LLF7bd1B1kHfYQYbxbFTBvYM1LoegXHn7P");
+t("ltc p2sh","wallet M8vKZqbkS7DRBGpn1Rv6AB5vGMKY9dGGgC");
+t("doge","wallet D6AFsfdzEVwtpc33X3FiTfeBgGAfvE3dfi");
+t("trx","wallet TAzNLU555pAZSmv5NiusS4AihvBgpMwbKY");
+t("ltc bech32","wallet ltc1qqu2zzt3mfp2kymmu3xt28v9aett7fu07sty0hp");
+t("solana","solana wallet 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU");
+t("sol addr only","7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU");
+t("phone 0044","call 0044 20 7946 0958");
+t("phone 001","call 001 415 555 2671");

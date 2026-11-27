@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloakvy — Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand"><img src="../icons/icon32.png" width="32" height="32" alt="" /><div>
+        <h1>Cloakvy — Settings</h1>
+        <p class="muted">AI Prompt Firewall · Local-first privacy controls. Nothing here sends data anywhere.</p>
+      </div></div>
+      <p id="feedback" class="feedback" role="status"></p>
+    </header>
+
+    <section class="panel">
+      <h2>Security mode</h2>
+      <label class="row"><span><b>Mode</b><small>Standard: balanced. Strict: aggressive — also flags long opaque tokens (more false positives). Custom: your category toggles below decide.</small></span>
+        <select id="opt-mode"><option value="standard">Standard</option><option value="strict">Strict</option><option value="custom">Custom</option></select>
+      </label>
+    </section>
+
+    <section class="panel">
+      <h2>Protection</h2>
+      <label class="row"><input type="checkbox" id="opt-protection" /><span><b>Protection enabled</b><small>Master switch.</small></span></label>
+      <label class="row"><input type="checkbox" id="opt-masking" /><span><b>Automatic masking</b><small>Replace sensitive data with placeholders before sending.</small></span></label>
+      <label class="row"><input type="checkbox" id="opt-auto" /><span><b>Auto-send sanitized prompt</b><small>Send automatically after masking, or let you review first when off.</small></span></label>
+      <label class="row"><input type="checkbox" id="opt-restoration" /><span><b>Restore in responses</b><small>Replace placeholders in AI replies with originals (display-only, locally).</small></span></label>
+      <label class="row"><input type="checkbox" id="opt-toasts" /><span><b>Notifications</b><small>Show brief on-page notifications.</small></span></label>
+      <label class="row"><input type="checkbox" id="opt-badge" /><span><b>Status badge</b><small>Show the shield badge on supported sites.</small></span></label>
+      <label class="row"><span><b>Theme</b><small>Popup and settings appearance.</small></span>
+        <select id="opt-theme"><option value="auto">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      </label>
+    </section>
+
+    <section class="panel">
+      <h2>Detection categories</h2>
+      <p class="muted">Toggle sensitive-data types. Rules are checksum-validated to limit false positives; card and Aadhaar shapes are still masked when a checksum was mistyped, because leaking is worse than a false positive.</p>
+      <div id="categories"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Test detection</h2>
+      <div class="reviewer">
+        <strong>Reviewer quick start</strong>
+        <ol>
+          <li>Click <b>Load example</b>, then <b>Scan text</b>.</li>
+          <li>Expect <b>Detected 12 items</b> and a masked preview below.</li>
+          <li>To test on a site: click <b>Copy test prompt</b>, open a supported AI chat, paste it, press <b>Enter</b>.</li>
+        </ol>
+        <p class="muted">Cloakvy validates real checksums, so invalid values (e.g. PAN <code>ABCDE1234F</code>, SSN <code>000-00-0000</code>, IP <code>999.999.999.999</code>) are intentionally not masked.</p>
+      </div>
+      <p class="muted">Paste text to see exactly what Cloakvy would mask. Runs locally in this page — nothing is stored, logged or sent anywhere.</p>
+      <div class="form">
+        <label>Sample text <textarea id="test-input" rows="4" placeholder="My email is john.doe@example.com and my card is 4111 1111 1111 1111"></textarea></label>
+        <div class="test-actions">
+          <button id="test-run" type="button">Scan text</button>
+          <button id="test-example" type="button" class="ghost">Load example</button>
+          <button id="test-copy" type="button" class="ghost">Copy test prompt</button>
+          <button id="test-clear" type="button" class="ghost">Clear</button>
+        </div>
+        <p id="test-summary" class="test-summary" role="status"></p>
+        <div id="test-chips" class="chips"></div>
+        <div>
+          <span class="preview-label">Masked preview</span>
+          <pre id="test-masked" class="masked-preview" aria-live="polite"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Supported websites</h2>
+      <div id="sites-options"></div>
+      <p class="muted">ChatGPT, Claude, Gemini, Microsoft Copilot and Perplexity each use their own adapter. If a site’s layout breaks, protection fails safe instead of sending unprotected content.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Site exclusions</h2>
+      <p class="muted">Hosts where protection stays paused by your explicit choice — never silent: the badge shows OFF there. One hostname per line (up to 20).</p>
+      <div class="form">
+        <label>Excluded hosts <textarea id="opt-exclusions" rows="3" placeholder="intranet.example.com"></textarea></label>
+        <button id="save-exclusions" type="button">Save exclusions</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Custom detection rules</h2>
+      <p class="muted">JavaScript regular expressions, validated locally. Example: employee IDs like <code>EMP-\d{5}</code>.</p>
+      <ul id="custom-list" class="custom-list"></ul>
+      <div class="form">
+        <label>Label <input id="rule-label" type="text" placeholder="Employee ID" /></label>
+        <label>Pattern <input id="rule-pattern" type="text" placeholder="EMP-\d{5}" /></label>
+        <label>Flags <input id="rule-flags" type="text" placeholder="i" value="i" /></label>
+        <label>Placeholder <input id="rule-category" type="text" placeholder="EMPLOYEE" value="CUSTOM" /></label>
+        <p id="rule-error" class="error"></p>
+        <button id="add-rule" type="button">Add rule</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Privacy</h2>
+      <p>All detection, masking and restoration run <b>locally in your browser</b>. The extension collects no prompts, no sensitive values, no browsing history and no analytics. Original values are held only in memory for the current conversation and are cleared when you reset data or leave the page. There is no API key, no account and no external server.</p>
+      <p class="muted">Aggregate counters (items detected, messages protected) are stored in <code>chrome.storage.local</code> to power the dashboard — they never contain sensitive values.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Data</h2>
+      <div class="actions">
+        <button id="reset-defaults" type="button" class="ghost">Restore defaults</button>
+        <button id="reset-data" type="button" class="danger">Reset protection data</button>
+      </div>
+      <p class="muted">Reset clears settings, zero-increments counters and tells any open AI chat to drop its in-memory mappings.</p>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

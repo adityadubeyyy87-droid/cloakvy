@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "style": "B1",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": {
+    "path": "narration.wav",
+    "lead": 0.15,
+    "tail": 0.3,
+    "name": "Bodi",
+    "id": "Bodi"
+  },
+  "captions": [],
+  "shots": [],
+  "sfx": []
+}

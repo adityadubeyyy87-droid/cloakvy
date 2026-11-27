@@ -1,0 +1,118 @@
+{
+  "_coords": "Design coords: x 0-1280 wide, y 0-2275.56 high (9:16). Caption band bottom: y>=2165 kept clear. All layer motion via bounded keys (smoothstep). Times shown as CUE-ID references resolved to seconds from voice\\cue-timings.json after build.",
+  "S1": {
+    "cues": ["c01", "c02", "c03", "c04"],
+    "start": "S1.start", "end": "S2.start",
+    "layers": [
+      { "type": "text", "text": "NOISE.", "x": 190, "y": 200, "size": 150, "bold": true, "color": "ink" },
+      { "type": "image", "path": "media/phone-slot.png", "x": 400, "y": 420, "w": 480, "keys": [
+        { "t": "@(c03.start-0.1)", "angle": 0 },
+        { "t": "@(c03.start+0.15)", "angle": 0.035 },
+        { "t": "@(c03.start+0.4)", "angle": -0.03 },
+        { "t": "@(c04.start-0.35)", "angle": 0 },
+        { "t": "@(c04.start+0.1)", "angle": -0.035 },
+        { "t": "@(c04.start+0.35)", "angle": 0.025 },
+        { "t": "@(c04.start+0.7)", "angle": 0 }
+      ]},
+      { "type": "image", "path": "media/fig-phone.png", "x": 350, "y": 980, "w": 560, "keys": [
+        { "t": 0, "y": 980 },
+        { "t": 1.2, "y": 972 },
+        { "t": 2.4, "y": 980 }
+      ]},
+      { "type": "text", "text": "NOISE", "x": 700, "y": 560, "size": 72, "bold": false, "color": "warm", "from": "@(c04.start)", "to": "@(c04.start+0.6)" },
+      { "type": "text", "text": "NOISE", "x": 980, "y": 700, "size": 84, "bold": true, "color": "red", "from": "@(c04.start+0.65)", "to": "@(S1.end)" },
+      { "type": "text", "text": "NOISE", "x": 220, "y": 520, "size": 66, "from": "@(c04.start+1.1)", "to": "@(S1.end)" }
+    ],
+    "sfx": [
+      { "kind": "tap", "time": "@(c03.start+0.05)", "gain": 0.05, "note": "swipe 1 - glass close" },
+      { "kind": "tap", "time": "@(c04.start-0.15)", "gain": 0.05, "note": "swipe 2" },
+      { "kind": "pop", "time": "@(S1.start+0.2)", "gain": 0.03, "note": "slot-machine phone reveal" }
+    ]
+  },
+  "S2": {
+    "cues": ["c05", "c06", "c07", "c08", "c09"],
+    "layers": [
+      { "type": "image", "path": "media/phone-slot.png", "x": 940, "y": 150, "w": 210, "angle": 1.5708, "keys": [
+        { "t": "@(S2.start)", "alpha": 0.85 }, { "t": "@(S2.start+0.8)", "alpha": 0.2 } ] },
+      { "type": "text", "text": "300 DAYS.", "x": 170, "y": 330, "size": 140, "bold": true },
+      { "type": "image", "path": "media/book-closed.png", "x": 350, "y": 1500, "w": 560, "keys": [
+        { "t": "@(c07.end)", "y": 1500 }, { "t": "@(c07.end+0.5)", "y": 1470 }, { "t": "@(c07.end+1.3)", "y": 1478 } ] },
+      { "type": "image", "path": "media/fig-look.png", "x": 760, "y": 700, "w": 460, "keys": [
+        { "t": "@(c08.start)", "y": 700 }, { "t": "@(c09.start)", "y": 692 } ] }
+    ],
+    "textLate": [
+      { "type": "text", "text": "TEN QUIET", "x": 200, "y": 620, "size": 92, "bold": true, "color": "green", "from": "@(c08.start)", "to": "@(S2.end)" },
+      { "type": "text", "text": "MINUTES.", "x": 200, "y": 730, "size": 92, "bold": true, "color": "green", "from": "@(c09.start)", "to": "@(S2.end)" }
+    ],
+    "sfx": [
+      { "kind": "paper", "time": "@(c07.start+0.1)", "gain": 0.05, "note": "book cover nudged, close + small room" }
+    ]
+  },
+  "S3": {
+    "cues": ["c10", "c11", "c12", "c13"],
+    "layers": [
+      { "type": "text", "text": "PAYS AFTER", "x": 100, "y": 300, "size": 96, "bold": true, "color": "green", "from": "@(c10.start+0.3)", "to": "@(S3.end)" },
+      { "type": "text", "text": "PAYS NOW", "x": 740, "y": 300, "size": 96, "bold": true, "color": "red", "from": "@(c12.start)", "to": "@(S3.end)" },
+      { "type": "image", "path": "media/star-meter.png", "x": 110, "y": 560, "w": 430, "keys": [
+        { "t": "@(c10.start+0.2)", "alpha": 1, "w": 430 },
+        { "t": "@(c10.start+0.55)", "w": 445 }, { "t": "@(c10.start+0.75)", "w": 430 },
+        { "t": "@(c10.start+1.1)", "w": 445 }, { "t": "@(c10.start+1.3)", "w": 430 },
+        { "t": "@(c10.start+1.65)", "w": 445 }, { "t": "@(c10.start+1.85)", "w": 430 } ] },
+      { "type": "image", "path": "media/phone-confetti.png", "x": 780, "y": 600, "w": 440, "from": "@(c12.start)", "keys": [
+        { "t": "@(c12.start)", "alpha": 1, "y": 600 },
+        { "t": "@(c12.start+0.35)", "y": 612 },
+        { "t": "@(c12.start+0.8)", "y": 600 } ] },
+      { "type": "image", "path": "media/fig-look.png", "x": 430, "y": 1580, "w": 420, "keys": [
+        { "t": "@(c10.start+0.5)", "y": 1580 }, { "t": "@(c11.start+0.4)", "y": 1574 } ] }
+    ],
+    "sfx": [
+      { "kind": "chime", "time": "@(c10.start+1.7)", "gain": 0.04, "note": "single restrained star-fill payoff; confetti deliberately dry (emptiness)" }
+    ]
+  },
+  "S4": {
+    "cues": ["c14", "c15"],
+    "layers": [
+      { "type": "image", "path": "media/fig-read.png", "x": 880, "y": 1650, "w": 320, "keys": [
+        { "t": "@(S4.start)", "y": 1650 }, { "t": "@(c15.start+0.6)", "y": 1646 } ] },
+      { "type": "text", "text": "10 PAGES", "x": 150, "y": 500, "size": 84, "bold": true, "color": "green", "from": "@(c14.start+0.2)", "to": "@(S4.end)" },
+      { "type": "line", "points": [[160, 660], [560, 660]], "color": "green", "keys": [
+        { "t": "@(c14.start+0.3)", "progress": 0 }, { "t": "@(c14.start+0.9)", "progress": 1 } ] },
+      { "type": "text", "text": "1000 SCROLLS", "x": 620, "y": 900, "size": 84, "bold": true, "color": "red", "from": "@(c15.start)", "to": "@(S4.end)" },
+      { "type": "line", "points": [[630, 1070], [1180, 1070]], "color": "red", "keys": [
+        { "t": "@(c15.start+0.2)", "progress": 0 }, { "t": "@(c15.start+1.1)", "progress": 1 } ] },
+      { "type": "arrow", "points": [[340, 700], [640, 860]], "keys": [
+        { "t": "@(c15.end-0.4)", "alpha": 1 } ] }
+    ],
+    "sfx": [
+      { "kind": "tap", "time": "@(c14.start+0.35)", "gain": 0.04, "note": "green counter print" },
+      { "kind": "tap", "time": "@(c15.start+0.3)", "gain": 0.04, "note": "red counter print" }
+    ]
+  },
+  "S5": {
+    "cues": ["c16"],
+    "layers": [
+      { "type": "text", "text": "ONE CHAPTER", "x": 130, "y": 380, "size": 88, "bold": true, "color": "green", "from": "@(c16.start+0.5)", "to": "@(S5.end)" },
+      { "type": "text", "text": "OR THE FEED?", "x": 660, "y": 540, "size": 88, "bold": true, "color": "red", "from": "@(c16.start+1.2)", "to": "@(S5.end)" },
+      { "type": "image", "path": "media/fig-decide.png", "x": 380, "y": 850, "w": 560, "keys": [
+        { "t": "@(c16.start+0.3)", "y": 850 },
+        { "t": "@(c16.start+1.1)", "y": 858 },
+        { "t": "@(c16.start+1.9)", "y": 846 } ] }
+    ],
+    "sfx": [
+      { "kind": "pop", "time": "@(c16.start+1.25)", "gain": 0.025, "note": "choice cards stack, gentle" }
+    ]
+  },
+  "S6": {
+    "cues": ["c17"],
+    "layers": [
+      { "type": "text", "text": "TOMORROW.", "x": 250, "y": 240, "size": 150, "bold": true, "from": "@(c17.start+0.9)", "to": "@(S6.end)" },
+      { "type": "image", "path": "media/lamp.png", "x": 300, "y": 320, "w": 640, "keys": [
+        { "t": "@(S6.start)", "y": 265, "alpha": 0.9 }, { "t": "@(S6.start+0.7)", "y": 320 } ] },
+      { "type": "image", "path": "media/fig-read.png", "x": 340, "y": 1250, "w": 600, "keys": [
+        { "t": "@(c17.start)", "y": 1262 }, { "t": "@(c17.start+0.8)", "y": 1250 } ] }
+    ],
+    "sfx": [
+      { "kind": "jingle", "time": "@(S6.start+0.65)", "gain": 0.035, "note": "lamp glow = single biggest accent" }
+    ]
+  }
+}

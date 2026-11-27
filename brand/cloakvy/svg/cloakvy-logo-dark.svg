@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-label="Cloakvy">
+<g transform="translate(8,8) scale(0.3203125)">
+<circle cx="256" cy="256" r="150" fill="#F8FAFC"/>
+<path d="M256 256 L403 171 L403 341 Z" fill="#081221"/>
+<circle cx="292" cy="256" r="20" fill="#2F5BFF"/>
+</g>
+<text x="196" y="80" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="1" fill="#F8FAFC">Cloakvy</text>
+<text x="197" y="124" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="22" letter-spacing="2" fill="#F8FAFC">AI PROMPT FIREWALL</text>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "kind": "image",
+  "model": "gemini-2.5-flash-image",
+  "requested_at": "2026-11-09T18:31:46.493Z",
+  "request_id": "951c2b11-173e-4f85-ab05-4c4cf26287c4",
+  "status": "failed_or_unknown",
+  "warning": "One request only; inspect provider history before retrying",
+  "error": "Provider HTTP 429; response body deliberately omitted"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" role="img" aria-label="AI Prompt Firewall">
+<g transform="translate(10,10) scale(0.3125)">
+<polygon points="256,76 412,166 412,346 256,436 100,346 100,166" fill="#F8FAFC"/>
+<rect x="242" y="56" width="28" height="400" fill="#081221"/>
+<circle cx="256" cy="256" r="24" fill="#2F5BFF"/>
+</g>
+<text x="196" y="80" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="3" fill="#F8FAFC">AI PROMPT</text>
+<text x="196" y="136" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="3" fill="#F8FAFC">FIREWALL</text>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "ttsChunks": [
+    { "id": "c01", "text": "Your phone is a slot machine" },
+    { "id": "c02", "text": "that never pays out." },
+    { "id": "c03", "text": "Every swipe spins the wheel," },
+    { "id": "c04", "text": "noise, noise, noise." },
+    { "id": "c05", "text": "And meanwhile," },
+    { "id": "c06", "text": "that book has sat unopened" },
+    { "id": "c07", "text": "for three hundred days." },
+    { "id": "c08", "text": "It asks almost nothing." },
+    { "id": "c09", "text": "Ten quiet minutes." },
+    { "id": "c10", "text": "Here's the strange part:" },
+    { "id": "c11", "text": "the book pays you after you invest." },
+    { "id": "c12", "text": "The phone pays you instantly" },
+    { "id": "c13", "text": "in confetti you can't spend." },
+    { "id": "c14", "text": "Ten pages a night" },
+    { "id": "c15", "text": "quietly outrun a thousand swipes." },
+    { "id": "c16", "text": "So tonight: one chapter, or the feed?" },
+    { "id": "c17", "text": "Pick the one that still remembers tomorrow." }
+  ],
+  "shotMap": {
+    "S1": ["c01", "c02", "c03", "c04"],
+    "S2": ["c05", "c06", "c07", "c08", "c09"],
+    "S3": ["c10", "c11", "c12", "c13"],
+    "S4": ["c14", "c15"],
+    "S5": ["c16"],
+    "S6": ["c17"]
+  },
+  "images": [
+    { "id": "fig-phone", "reference": false, "prompt": "A single slender minimalist hand-drawn stick figure, drawn with fine slightly irregular black ink pen outlines: modest round head, black oval dot eyes, one thick expressive raised eyebrow, one flat brow, wide-open excited mouth, long single-line torso and limbs (about 4.5 heads tall), small oval hands and feet. The figure stands and holds a large dark-ink smartphone in both hands at chest height, thumb raised mid-swipe over the screen, leaning slightly forward, feet planted apart. A few small warm-yellow and red marker accent strokes around the phone screen suggest glow and motion. Flat 2D hand-drawn explainer style, no shading, no gradients, no text, no letters, no numbers, isolated element, solid transparent background, PNG. Vertical portrait composition." },
+    { "id": "fig-look", "reference": true, "refFrom": "fig-phone", "prompt": "Modify: same slender hand-drawn stick figure character, same ink line weight and proportions, transparent background, no text. Now the figure stands with both arms slightly behind its back, head turned in three-quarter profile glancing down and to its left with hesitant raised eyebrows and a small unsure frown, eyes lowered, feet planted close together, shoulder shifted slightly back. Replace the phone with nothing in hand; keep the two small warm accent strokes minimal or remove them. Flat 2D hand-drawn explainer style, no shading, no gradients, PNG transparent." },
+    { "id": "fig-read", "reference": true, "refFrom": "fig-phone", "prompt": "Modify: same slender hand-drawn stick figure character, same ink line weight and proportions, transparent background, no text. Now the figure sits cross-legged on the ground seen from a three-quarter angle, holding a large open book in both hands so its arms actually touch the covers, head tilted gently down toward the pages, relaxed shoulders, calm closed-mouth small smile, eyebrows soft, feet visible under crossed legs showing believable weight. No props other than the book. Flat 2D hand-drawn explainer style, no shading, no gradients, PNG transparent." },
+    { "id": "fig-decide", "reference": true, "refFrom": "fig-phone", "prompt": "Modify: same slender hand-drawn stick figure character, same ink line weight and proportions, transparent background, no text. Now the figure stands facing forward, left hand holding a closed hardcover book at hip height, right hand holding the smartphone loosely at the other hip, head tilted back a little with pinched asymmetric eyebrows and a squinting strained mouth, body leaning slightly away from the phone side, knees slightly bent. The two held props clearly touch the hands. Flat 2D hand-drawn explainer style, no shading, no gradients, PNG transparent." },
+    { "id": "phone-slot", "reference": false, "prompt": "A hand-drawn oversized smartphone in fine slightly irregular black ink outlines, flat 2D explainer style, no shading, no gradients, no text, no letters, no numbers, transparent background, PNG. The phone stands upright in portrait orientation; its screen shows a simple slot machine: three stacked rectangular reels with rounded corners drawn as plain ink outlines, one reel showing a small warm-yellow star shape, one a small red circle, one an ink square, plus a small ink lever arm on the right side of the frame. A few tiny red and warm-yellow marker accents on the screen edge. Vertical composition with empty space below the phone." },
+    { "id": "phone-confetti", "reference": false, "prompt": "A hand-drawn oversized smartphone in fine slightly irregular black ink outlines, flat 2D explainer style, no shading, no gradients, no text, no letters, no numbers, transparent background, PNG. Phone upright in portrait orientation; the screen is a plain empty pale rectangle with a small pale coin slot near the bottom; above and around the phone small hand-drawn confetti pieces burst outward: tiny red triangles, warm-yellow squares, navy dots and thin curved motion arcs, drawn sparse and playful, radiating from the top of the screen and drifting downward around the sides. Vertical composition." },
+    { "id": "book-closed", "reference": false, "prompt": "A single closed hardcover book drawn in fine slightly irregular black ink outlines, flat 2D hand-drawn explainer style, no shading, no gradients, no text on the cover except nothing at all, no letters, no numbers, transparent background, PNG. The book lies slightly angled, seen in a three-quarter view standing on a thin ink dusting of four or five tiny dust specks and one faint cobweb-like curl line beside it; a small dusty rough texture patch on the lower spine only as a few ink strokes; a red cloth bookmark ribbon peeks out from the pages. A tiny warm-yellow marker accent on the cover corner. Horizontal element composition." },
+    { "id": "book-open", "reference": false, "prompt": "A single open hardcover book drawn in fine slightly irregular black ink outlines, flat 2D hand-drawn explainer style, no shading, no gradients, no text, no letters, no numbers, transparent background, PNG. The book lies open seen from a front three-quarter view with two fanned pages lifted mid-turn on the right side, curved page edges suggested with two faint gray line hints, a green bookmark ribbon lying across the right page, and two small ink speck dots below. A tiny warm-yellow marker accent glow line above the open pages. Horizontal element composition." },
+    { "id": "star-meter", "reference": false, "prompt": "One hand-drawn progress meter badge in fine slightly irregular black ink outlines, flat 2D explainer style, no shading, no gradients, no text, no letters, no numbers, transparent background, PNG. Design: a large five-pointed star at the top drawn in ink with a green marker fill on only its lower half showing partial progress, below it three small coin shapes in warm yellow with tiny curved dashed arcs rising toward the star from the left. The meter is tilted slightly for a hand-drawn feel, width wider than tall, isolated on transparent background." },
+    { "id": "lamp", "reference": false, "prompt": "One hand-drawn desk lamp in fine slightly irregular black ink outlines, flat 2D explainer style, no shading, no gradients, no text, no letters, no numbers, transparent background, PNG. An angled lamp arm from the upper right pointing down-left with a simple cone shade; beneath the shade a soft warm-yellow light cone made of two curved lines filled with a very light warm-yellow wash fading with two faint curved stroke hints toward the lower left; a small round switch dot on the arm. Vertical lamp composition with the cone dominating the lower half." }
+  ]
+}

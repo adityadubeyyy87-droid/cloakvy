@@ -1,0 +1,18 @@
+{
+  "appName": {
+    "message": "Cloakvy: AI Prompt Firewall",
+    "description": "Extension name shown in chrome://extensions and the Web Store."
+  },
+  "appShortName": {
+    "message": "Cloakvy",
+    "description": "Short name used on small UI surfaces."
+  },
+  "appDescription": {
+    "message": "Cloakvy masks emails, cards, keys and more before they reach AI chat — 100% local.",
+    "description": "Extension description."
+  },
+  "actionTitle": {
+    "message": "Cloakvy: AI Prompt Firewall",
+    "description": "Title of the toolbar action / popup."
+  }
+}

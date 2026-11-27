@@ -1,0 +1,13 @@
+# Installed dependencies (regenerate from package.json / skill manifests)
+node_modules/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp~
+
+# Local environment / secrets
+.env
+.env.*

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloakvy — AI Prompt Firewall</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="popup__header">
+      <div class="brand">
+        <img class="brand__img" src="../icons/icon32.png" width="32" height="32" alt="Cloakvy" />
+        <div>
+          <h1>Cloakvy</h1>
+          <p class="sub">AI Prompt Firewall · local only</p>
+        </div>
+      </div>
+      <div class="status">
+        <span id="status-dot" class="status__dot" data-state="on" aria-hidden="true"></span>
+        <span id="status-text">Protection active</span>
+      </div>
+    </header>
+
+    <section class="card onboarding" id="onboarding" hidden>
+      <h2>Private by default</h2>
+      <p class="muted">Cloakvy detects sensitive data in your prompts locally, masks it before the AI sees it, and restores it in the reply on your screen. Nothing leaves this device.</p>
+      <div class="onboarding-actions">
+        <button id="onboarding-start" type="button">Got it</button>
+        <button id="onboarding-settings" type="button" class="ghost">Configure</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row between">
+        <div>
+          <strong>Protection</strong>
+          <div class="muted">Mask sensitive data before it reaches the AI.</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle" checked />
+          <span class="slider"></span>
+          <span id="toggle-label" class="toggle-label">On</span>
+        </label>
+      </div>
+      <div class="mode-line">Mode: <strong id="mode-label">Standard</strong> <span class="muted" id="mode-hint"></span></div>
+      <div class="context" id="context">Checking this tab…</div>
+    </section>
+
+    <section class="stats" aria-label="Protection activity (counts only, no sensitive data)">
+      <div class="stat"><strong id="stat-detected">0</strong><span>items detected</span></div>
+      <div class="stat"><strong id="stat-protected">0</strong><span>messages protected</span></div>
+      <div class="stat"><strong id="stat-restored">0</strong><span>restored</span></div>
+      <div class="stat"><strong id="stat-checked">0</strong><span>checked</span></div>
+    </section>
+
+    <section class="card">
+      <h2>Supported platforms</h2>
+      <ul id="sites" class="sites"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Recent activity</h2>
+      <p class="muted">Counts and timestamps only — never prompt text.</p>
+      <ul id="activity" class="activity"></ul>
+    </section>
+
+    <section class="card">
+      <p id="restore-line" class="restore-line"></p>
+      <p id="privacy-note" class="privacy-note"></p>
+      <div class="actions">
+        <button id="open-settings" type="button">Open settings</button>
+        <button id="clear-mappings" type="button" class="ghost">Clear mappings</button>
+      </div>
+      <p id="clear-feedback" class="feedback" role="status"></p>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

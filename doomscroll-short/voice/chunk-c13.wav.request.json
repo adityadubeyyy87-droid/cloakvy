@@ -1,0 +1,11 @@
+{
+  "kind": "speech",
+  "model": "gemini-3.8-flash-lite-tts",
+  "requested_at": "2026-11-09T18:13:30.673Z",
+  "request_id": "e4be715d-9ddb-4584-bb0e-5d40f7f4ef0a",
+  "status": "complete",
+  "warning": "One request only; inspect provider history before retrying",
+  "nativeMime": "audio/wav",
+  "bytes": 119398,
+  "sha256": "c0c407a31d43e566ded08a1da3b5e32489d65c18eedb1662ad0f82d01f66d3e9"
+}

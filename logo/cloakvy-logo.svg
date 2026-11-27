@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-label="Cloakvy">
+  <defs>
+    <linearGradient id="gradL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1D3A"/>
+      <stop offset="1" stop-color="#143A6B"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,0) scale(0.4296875)">
+    <rect width="512" height="512" rx="92" fill="url(#gradL)"/>
+    <path d="M122 78 H390 V250 L256 434 L122 250 Z" fill="#FFFFFF"/>
+    <path d="M170 170 L256 306 L342 170" fill="none" stroke="#0B1D3A" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="216" r="20" fill="#14B8A6"/>
+  </g>
+  <text x="252" y="118" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="88" font-weight="800" fill="#0B1D3A">Cloakvy</text>
+  <text x="254" y="156" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="24" fill="#64748b">Private by design</text>
+</svg>

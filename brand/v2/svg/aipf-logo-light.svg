@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 180" role="img" aria-label="AI Prompt Firewall">
+<g transform="translate(8,8) scale(0.3203125)">
+<circle cx="132" cy="256" r="14" fill="#94A3B8"/>
+<circle cx="188" cy="256" r="20" fill="#94A3B8"/>
+<rect x="240" y="136" width="32" height="240" rx="8" fill="#081221"/>
+<circle cx="340" cy="256" r="26" fill="#2F5BFF"/>
+</g>
+<text x="196" y="80" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="3" fill="#081221">AI PROMPT</text>
+<text x="196" y="136" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="52" font-weight="700" letter-spacing="3" fill="#081221">FIREWALL</text>
+</svg>

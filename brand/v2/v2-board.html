@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>AI Prompt Firewall — V1 vs V2 Board</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--mid:#081221;--cob:#2F5BFF;--ice:#F8FAFC;--steel:#94A3B8;--ln:#E2E8F0}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 Inter,Segoe UI,system-ui,sans-serif;background:var(--ice);color:var(--mid)}
+.wrap{max-width:1020px;margin:0 auto;padding:26px 18px 60px}
+h1{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#64748B}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#64748B;margin:30px 0 10px;border-bottom:1px solid var(--ln);padding-bottom:6px}
+.panel{border:1px solid var(--ln);border-radius:16px;background:#fff;padding:24px;margin:12px 0}
+.dark{background:var(--mid);color:var(--ice);border-color:var(--mid)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.vs{grid-template-columns:1fr}}
+.vs .cell{border:1px solid var(--ln);border-radius:12px;padding:18px;text-align:center}
+.vs img{width:130px;height:130px}
+.wm{font-weight:700;font-size:28px;letter-spacing:.08em;line-height:1.3}
+.wm small{display:block}
+.sizes{display:flex;gap:26px;align-items:flex-end;flex-wrap:wrap}
+.lab{font-size:12px;color:#64748B;text-align:center;margin-top:6px}
+.muted{color:#64748B}.dark .muted{color:var(--steel)}
+.badge{display:inline-block;background:var(--cob);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.06em}
+.chrome{border:1px solid var(--ln);border-radius:14px;overflow:hidden;background:#fff}
+.bar{background:#F1F5F9;padding:10px 14px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--ln)}
+.d{width:12px;height:12px;border-radius:50%}
+.url{flex:1;background:#fff;border:1px solid var(--ln);border-radius:999px;padding:6px 14px;font-size:13px}
+.chat{padding:20px}.bubble{border:1px solid var(--ln);border-radius:12px;padding:12px;max-width:620px}
+.code{font-family:ui-monospace,Consolas,monospace;background:#EFF6FF;padding:1px 5px;border-radius:5px}
+table{width:100%;border-collapse:collapse}td,th{border:1px solid var(--ln);padding:9px 10px;text-align:left;font-size:14px}
+th{background:#F8FAFC}
+</style></head><body><div class="wrap">
+<h1>AI Prompt Firewall — V1 vs V2 · New best: “Prompt Gate”</h1>
+
+<section class="panel dark">
+  <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+    <img src="png/icon-512.png" width="110" height="110">
+    <div class="wm">AI PROMPT<small>FIREWALL</small></div>
+  </div>
+  <p class="muted">V2 primary on dark — cursor-gate bar + cobalt packet. <span class="badge">RECOMMENDED</span></p>
+</section>
+
+<section class="panel">
+  <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+    <img src="png/icon-512.png" width="110" height="110">
+    <div class="wm">AI PROMPT<small>FIREWALL</small></div>
+  </div>
+  <p class="muted">V2 primary on light.</p>
+</section>
+
+<h2>Head-to-head at real sizes</h2>
+<div class="vs">
+  <div class="cell"><img src="../final/png/icon-512.png"><p><b>V1 · A-Filter</b> (current in extension)<br><span class="muted">A monogram + cobalt slit</span></p>
+  <div class="sizes" style="justify-content:center"><img src="../final/png/icon-48.png" width="48"><img src="../final/png/icon-32.png" width="32"><img src="../final/png/icon-16.png" width="16"></div></div>
+  <div class="cell"><img src="png/icon-512.png"><p><b>V2 · Prompt Gate ★ new best</b><br><span class="muted">Cursor bar + data → cobalt packet</span></p>
+  <div class="sizes" style="justify-content:center"><img src="png/icon-48.png" width="48"><img src="png/icon-32.png" width="32"><img src="png/icon-16.png" width="16"></div></div>
+</div>
+
+<h2>Verdict table</h2>
+<div class="panel"><table>
+<tr><th>Criterion</th><th>V1 A-Filter</th><th>V2 Prompt Gate</th></tr>
+<tr><td>Specific to <i>prompts</i></td><td>Generic A</td><td><b>Text cursor</b> — owns the meaning</td></tr>
+<tr><td>16px toolbar read</td><td>Triangle blob risk</td><td><b>Bar + cobalt dot</b> silhouette</td></tr>
+<tr><td>One-ink mono</td><td>Needs negative slit</td><td>Native (gaps do it)</td></tr>
+<tr><td>Ownability</td><td>A is crowded</td><td><b>Bar+dot chord</b> is rarer</td></tr>
+<tr><td>Pure monogram recall</td><td><b>Stronger (A)</b></td><td>Weaker alone — needs lockup</td></tr>
+</table><p class="muted">Full rationale in <a href="V2.md" style="color:var(--cob)">V2.md</a>. Palette/type unchanged — adoption is a pure icon swap.</p></div>
+
+<h2>Mono + mockup</h2>
+<div class="panel"><div class="row vs">
+  <div class="cell"><img src="png/icon-mono-white-512.png"><p><b>Mono white</b></p></div>
+  <div class="cell"><img src="png/icon-mono-black-512.png"><p><b>Mono black</b></p></div>
+</div></div>
+<div class="chrome">
+  <div class="bar"><span class="d" style="background:#F87171"></span><span class="d" style="background:#FBBF24"></span><span class="d" style="background:#34D399"></span>
+  <span class="url">chatgpt.com</span><img src="png/icon-32.png" width="22" height="22"></div>
+  <div class="chat"><div class="bubble">My email is <span class="code">[EMAIL_1]</span> and phone <span class="code">[PHONE_1]</span>. Draft a reply…</div>
+  <p class="muted">Toolbar (bar+dot) + masked prompt — flat, no glow, honest mockup.</p></div>
+</div>
+</div></body></html>
