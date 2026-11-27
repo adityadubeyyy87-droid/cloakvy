@@ -11,7 +11,8 @@ permissions:
 jobs:
   verify:
     name: Test, build and package
-    runs-on: ubuntu-latest
+    # build.mjs uses PowerShell Compress-Archive for the release ZIPs.
+    runs-on: windows-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -19,7 +20,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
 
       - name: Run unit, integration and accuracy tests
         run: npm test
